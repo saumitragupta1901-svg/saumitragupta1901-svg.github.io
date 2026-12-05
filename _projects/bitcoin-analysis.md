@@ -1,4 +1,3 @@
-
 ---
 name: "Beyond the Price: Understanding Bitcoin's Volatility"
 tools: [Python, Pandas, Altair, Vega-Lite, Data Visualization]
